@@ -27,7 +27,39 @@ const BOOKS = [
  {id:"b11", title:"Entrepreneurship & Small Business Management", author:"Timmons & Spinelli", course:"MBC 404", price:1600, old:3500, cond:"Fair", c1:"#78716C", c2:"#292524",
   desc:"Honest workhorse copy. Cover is creased and a page corner is folded, but everything is legible and complete."},
  {id:"b12", title:"Media and Society", author:"Graeme Burton", course:"MBC 108", price:1400, old:3200, cond:"Good", c1:"#FCA55D", c2:"#B45309",
-  desc:"Light pencil notes on a handful of pages. Clean cover. An easy start for the MBC foundation courses."}
+  desc:"Light pencil notes on a handful of pages. Clean cover. An easy start for the MBC foundation courses."},
+ {id:"b13", title:"Exam Preparatory Manual for Undergraduates: Medicine", author:"Archith Boloor", course:"Medicine", price:4500, old:9000, cond:"Good", c1:"#FF9A3D", c2:"#E4560A", img:"img/b01.jpg", cat:"med",
+  desc:"Exam-focused summaries with plenty of practice MCQs. Cover is clean with light corner wear only. A solid prep companion for medicine and nursing finals."},
+ {id:"b14", title:"The Short Textbook of Medical Microbiology", author:"Satish Gupte", course:"Medicine", price:2000, old:4500, cond:"Fair", c1:"#F5B04A", c2:"#D97706", img:"img/b02.jpg", cat:"med",
+  desc:"Older edition, honestly used. Cover is creased and yellowed at the edges, but the pages are intact and every chapter is readable. The cheapest way to cover microbiology basics."},
+ {id:"b15", title:"Textbook of Pharmacology, Pathology & Genetics for Nurses-II", author:"Suresh Sharma", course:"Nursing", price:3000, old:6500, cond:"Good", c1:"#E86A33", c2:"#9A3412", img:"img/b03.jpg", cat:"med",
+  desc:"Second edition for the revised BSc nursing syllabus. Cover is bright with light edge wear. Clean, readable copy."},
+ {id:"b16", title:"Anatomy Coloring Workbook", author:"Princeton Review \u00B7 E. Alcamo", course:"Anatomy", price:3500, old:8000, cond:"Very good", c1:"#37352F", c2:"#0F0F10", img:"img/b04.jpg", cat:"med",
+  desc:"Learn anatomy by colouring it in. Fourth edition with the glossary of common terms. Cover and pages look barely used."},
+ {id:"b17", title:"Fluid, Electrolyte and Acid-Base Physiology", author:"Kamel & Halperin", course:"Medicine", price:6500, old:14000, cond:"Good", c1:"#F97316", c2:"#7C2D12", img:"img/b05.jpg", cat:"med",
+  desc:"The problem-based approach to fluids and electrolytes, fifth edition from Elsevier. Light wear at the corners of the soft cover."},
+ {id:"b18", title:"Park's Textbook of Preventive and Social Medicine", author:"K. Park", course:"Medicine", price:5500, old:11000, cond:"Very good", c1:"#57534E", c2:"#1C1917", img:"img/b06.jpg", cat:"med",
+  desc:"Hardcover, clean. The 28th edition of the standard community health reference."},
+ {id:"b19", title:"First Aid for the USMLE Step 1 2026", author:"Tao Le et al.", course:"USMLE", price:12000, old:24000, cond:"Very good", c1:"#FDBA74", c2:"#C2410C", img:"img/b07.jpg", cat:"med",
+  desc:"The current 2026 edition, the most-used Step 1 review with over 1,000 high-yield facts. Copy looks crisp and barely handled."},
+ {id:"b20", title:"Ross and Wilson Anatomy and Physiology in Health and Illness", author:"Anne Waugh & Allison Grant", course:"Nursing", price:4500, old:9500, cond:"Good", c1:"#FF8A3D", c2:"#EA580C", img:"img/b08.jpg", cat:"med",
+  desc:"A previous library copy, so there is a sticker on the cover and some edge wear. The classic nursing anatomy and physiology text, all pages intact."},
+ {id:"b21", title:"Knowledge Encyclopedia Human Body!", author:"DK", course:"Reference", price:4000, old:8500, cond:"Very good", c1:"#D97706", c2:"#78350F", img:"img/b09.jpg", cat:"med",
+  desc:"Glossy DK visual encyclopedia with 3D anatomy artwork. Great for building the basics fast. Hardcover in clean shape."},
+ {id:"b22", title:"Gray's Anatomy for Students, Volume II", author:"Drake, Vogl & Mitchell", course:"Anatomy", price:9000, old:18000, cond:"Very good", c1:"#FB923C", c2:"#9A3412", img:"img/b10.jpg", cat:"med",
+  desc:"Volume II of the Third South Asia Edition. Large, clean volume with the colour illustrations Gray's is known for."},
+ {id:"b23", title:"Textbook of Cardiovascular Medicine", author:"Eric J. Topol (ed.)", course:"Medicine", price:12000, old:26000, cond:"Good", c1:"#78716C", c2:"#292524", img:"img/b11.jpg", cat:"med",
+  desc:"Heavy specialist cardiology reference, third edition. Hardcover with light scuffing. For the serious clinical reader."},
+ {id:"b24", title:"Pneumologie Clinica", author:"Camelia C. Diaconu", course:"Medicine", price:3000, old:7000, cond:"Good", c1:"#FCA55D", c2:"#B45309", img:"img/b12.jpg", cat:"med",
+  desc:"Clinical pneumology textbook. Note: the text is in Romanian, so it suits a niche reader. Clean copy."},
+ {id:"b25", title:"BD Chaurasia's Human Anatomy, Volume 3: Head and Neck", author:"BD Chaurasia", course:"Anatomy", price:5000, old:10000, cond:"Good", c1:"#FF6A2A", c2:"#B0320C", img:"img/b13.jpg", cat:"med",
+  desc:"Tenth edition, head and neck volume, regional and applied. Cover is bright with light handling marks."},
+ {id:"b26", title:"BD Chaurasia's Human Anatomy, Volume 2: Lower Limb, Abdomen and Pelvis", author:"BD Chaurasia", course:"Anatomy", price:5000, old:10000, cond:"Good", c1:"#FF7A3D", c2:"#B45309", img:"img/b14.jpg", cat:"med",
+  desc:"Ninth edition, lower limb and abdomen volume. Cover shows some creasing at the edges; inside is a dependable dissection and clinical companion."},
+ {id:"b27", title:"GNM: General Nursing and Midwifery, 1st Year Volume 1", author:"Toppersnotes", course:"Nursing", price:2500, old:5500, cond:"Good", c1:"#FDAF75", c2:"#C2410C", img:"img/b15.jpg", cat:"med",
+  desc:"Compiled notes for GNM first year: bio science, anatomy and physiology, microbiology, psychology and sociology. Cover is creased at one edge."},
+ {id:"b28", title:"Textbook of General Anatomy with Early Clinical Exposure", author:"Yogesh Sontakke", course:"Anatomy", price:4000, old:8000, cond:"Very good", c1:"#FF8A3D", c2:"#9A3412", img:"img/b16.jpg", cat:"med",
+  desc:"Competency-based general anatomy per the latest NMC guidelines. Crisp copy with clean pages."}
 ];
 
 const fmt = n => "\u20A6" + n.toLocaleString("en-NG");
@@ -48,6 +80,7 @@ let deliv = "pickup", pay = "pod";
 let lastOrder = null, sheetOpen = false;
 
 function cover(b, cls, big) {
+  if (b.img) return '<div class="' + cls + '"><img class="coverimg" src="' + b.img + '" alt="' + b.title + ' cover" loading="lazy"></div>';
   return '<div class="' + cls + '" style="background:linear-gradient(135deg,' + b.c1 + ',' + b.c2 + ')">' +
     '<span class="pcode">' + b.course + '</span>' +
     '<span class="' + (big ? "btitle" : "ptitle") + '">' + b.title + '</span>' +
@@ -85,7 +118,9 @@ function renderHome() {
     '<button class="promo-btn" data-action="open-sell">See how selling works</button>' +
     '<div class="promo-art"><i></i><i></i><i></i></div></div>' +
     '<div class="sechead"><h2>Books for MBC courses</h2><a class="seeall" href="#/search">See all</a></div>' +
-    '<div class="grid">' + BOOKS.slice(0, 8).map(cardHTML).join("") + '</div>' +
+    '<div class="grid">' + BOOKS.filter(b => !b.cat).slice(0, 8).map(cardHTML).join("") + '</div>' +
+    '<div class="sechead"><h2>Medicine & Nursing shelf</h2><a class="seeall" href="#/search">See all</a></div>' +
+    '<div class="grid">' + BOOKS.filter(b => b.cat === "med").map(cardHTML).join("") + '</div>' +
     '<div class="sechead"><h2>Everything below \u20A62,000</h2></div>' +
     '<div class="grid" style="padding-bottom:14px">' + cheap.map(cardHTML).join("") + '</div>';
 }
