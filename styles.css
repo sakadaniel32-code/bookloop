@@ -128,3 +128,4 @@ textarea.tinput{resize:none;min-height:74px}
 #tabbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;width:min(400px,calc(100% - 40px));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 12px 40px rgba(20,20,25,.18);display:flex;padding:6px;z-index:50}
 #tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:600;color:#A19D93;padding:9px 0 7px;border-radius:999px}
 #tabbar a.on{background:var(--ink);color:#fff}
+.coverimg{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
