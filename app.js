@@ -109,7 +109,7 @@ function badgeHTML() { return cartCount() ? '<span class="cart-badge">' + cartCo
 
 function renderHome() {
   const cheap = BOOKS.filter(b => b.price < 2000);
-  return '<header class="topbar"><div class="loc"><small>' + pinSVG + 'Current campus</small><strong>DELSU \u00B7 MBC</strong></div>' +
+  return '<header class="topbar"><div class="loc"><small>' + pinSVG + 'Current campus</small><strong>Delta State University</strong></div>' +
     '<button class="sellpill" data-action="open-sell">Sell a book</button></header>' +
     '<div class="searchbar" data-action="go" data-to="#/search">' + searchSVG +
     '<input readonly placeholder="Find a course text"/><span style="margin-left:4px">' + filterSVG + '</span></div>' +
