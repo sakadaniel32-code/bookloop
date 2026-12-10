@@ -191,11 +191,12 @@ function render() {
   else if (parts[0] === "search") { nav = "search"; html = renderSearch(); }
   else if (parts[0] === "product") { nav = ""; html = renderProduct(parts[1]); }
   else if (parts[0] === "cart") { nav = "cart"; html = renderCart(); }
-  else if (parts[0] === "checkout") { nav = ""; html = renderCheckout(); }
+  else if (parts[0] === "checkout") { if (!cartCount()) { location.hash = "#/"; return; } nav = ""; html = renderCheckout(); }
   else if (parts[0] === "success") { nav = ""; html = renderSuccess(); }
   if (sheetOpen) html += renderSellSheet();
   $("#app").innerHTML = html + '<div class="toast" id="toast"></div>';
   document.querySelectorAll("#tabbar a").forEach(a => a.classList.toggle("on", a.dataset.nav === nav));
+  $("#tabbar").style.display = (nav === "" ? "none" : "flex");
   const sq = $("#sq");
   if (sq) sq.addEventListener("input", e => { query = e.target.value; refreshSearchResults(e.target); });
 }
