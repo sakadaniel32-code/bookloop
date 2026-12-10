@@ -230,12 +230,12 @@ async function placeOrder() {
   try {
     const r = await fetch(SB_URL + "/rest/v1/market_orders", {
       method: "POST",
-      headers: { "apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY, "Content-Type": "application/json", "Prefer": "return=representation" },
+      headers: { "apikey": SB_KEY, "Authorization": "Bearer " + SB_KEY, "Content-Type": "application/json", "Prefer": "return=minimal" },
       body: JSON.stringify(payload)
     });
     if (!r.ok) throw new Error("HTTP " + r.status);
     const saved = await r.json();
-    const ref = (saved && saved[0] && saved[0].id ? String(saved[0].id).slice(0, 8) : "BK" + Date.now().toString(36)).toUpperCase();
+    const ref = ("BK" + Math.random().toString(36).slice(2, 6) + Date.now().toString(36).slice(-3)).toUpperCase();
     lastOrder = { ref, pay };
     cart = {}; saveCart(); updateBadge();
     location.hash = "#/success";
